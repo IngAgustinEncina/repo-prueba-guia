@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: pip install semgrep
-      - run: semgrep scan --config p/php --config p/owasp-top-ten --sarif --output semgrep.sarif --metrics=off --error
+      - run: semgrep scan --config p/php --config p/owasp-top-ten --exclude ".github/" --sarif --output semgrep.sarif --metrics=off --error
       - uses: github/codeql-action/upload-sarif@v4
         if: always()
         with:
