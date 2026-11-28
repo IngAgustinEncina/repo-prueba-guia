@@ -3,7 +3,7 @@
   "description": "Repositorio de prueba para la guía práctica de la Semana 11",
   "type": "project",
   "require": {
-    "php": ">=8.3"
+    "php": ">=8.2"
   },
   "require-dev": {
     "phpunit/phpunit": "^11.0"

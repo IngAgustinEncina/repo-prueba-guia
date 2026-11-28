@@ -1,6 +1,6 @@
 # Convenciones del repositorio de prueba
 
-- Usar PHP 8.3 y Composer.
+- Usar PHP 8.2 o superior (8.3 en CI) y Composer.
 - Ejecutar las pruebas con `vendor/bin/phpunit`.
 - Todo cambio entra por pull request a `main`.
 - No subir credenciales reales: usar valores de ejemplo obvios.
